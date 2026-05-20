@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local/private configuration
+configs/model_configs.json
+*.env
+.env
+
+# Local validation outputs
+_validation_gt/
+evaluation_results/scenario_b/
+**/heatmaps/
+
+# Raw provider logs are intentionally excluded from the public release
+**/llm_logs/
+experiment_logs/
+logs/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large/generated archives
+*.zip
+*.tar
+*.tar.gz
+*.7z

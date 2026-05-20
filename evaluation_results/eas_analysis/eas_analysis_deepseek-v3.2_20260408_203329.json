@@ -1,0 +1,51 @@
+{
+  "timestamp": "20260408_203329",
+  "model_name": "deepseek-v3.2",
+  "data_file": "C:\\Users\\16928\\AppData\\Local\\Temp\\tmpfc7tnq2y.json",
+  "total_samples": 27,
+  "overall_eas": -0.8028396992974245,
+  "parameter_eas": {
+    "rho": {
+      "elasticities_llm": [
+        -0.05555555555555559,
+        -0.1111111111111111,
+        -0.3333333333333332
+      ],
+      "elasticities_bne": [
+        0.0,
+        0.0,
+        0.49999999999999983
+      ],
+      "eas_score": -0.9819805060619657,
+      "pearson_corr": -0.9819805060619657,
+      "pearson_p": 0.12103771832367664,
+      "spearman_corr": -0.8660254037844387,
+      "spearman_p": 0.3333333333333332,
+      "rmse": 0.486441686539396,
+      "direction_consistency": 0.0,
+      "mean_elasticity_llm": -0.16666666666666663,
+      "mean_elasticity_bne": 0.1666666666666666
+    },
+    "v_mean": {
+      "elasticities_llm": [
+        -0.7083333333333333,
+        -0.3888888888888889,
+        -0.9861111111111109
+      ],
+      "elasticities_bne": [
+        -0.5833333333333333,
+        -0.41666666666666674,
+        -0.0833333333333334
+      ],
+      "eas_score": -0.6236988925328834,
+      "pearson_corr": -0.6236988925328834,
+      "pearson_p": 0.5712582975785658,
+      "spearman_corr": -0.5,
+      "spearman_p": 0.6666666666666667,
+      "rmse": 0.526435916007401,
+      "direction_consistency": 1.0,
+      "mean_elasticity_llm": -0.6944444444444443,
+      "mean_elasticity_bne": -0.36111111111111116
+    }
+  }
+}

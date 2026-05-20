@@ -1,0 +1,33 @@
+{
+  "experiment_type": "sensitivity_analysis",
+  "design": "3x3_grid",
+  "rho_values": [
+    0.3,
+    0.6,
+    0.9
+  ],
+  "v_ranges": [
+    [
+      0.3,
+      0.6
+    ],
+    [
+      0.6,
+      0.9
+    ],
+    [
+      0.9,
+      1.2
+    ]
+  ],
+  "prompt_version": "b.v5",
+  "models": [
+    "qwen-plus",
+    "qwen-plus-2025-12-01",
+    "qwen3-max-2026-01-23",
+    "qwen3-max"
+  ],
+  "num_trials": 3,
+  "timestamp": "20260406_205838",
+  "resume_dir": "sensitivity_results\\scenario_b\\sensitivity_3x3_b.v5_20260406_180933"
+}

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "From Outcomes to Mechanisms: A Benchmark for Diagnosing LLM's Mechanism Hallucination on Data Inference Externalities"
+message: "If you use this benchmark, please cite the associated KDD paper."
+type: software
+authors:
+  - name: "Anonymous Authors"
+year: 2026
+license: MIT

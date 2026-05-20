@@ -1,0 +1,51 @@
+{
+  "timestamp": "20260408_182829",
+  "model_name": "deepseek-v3-0324",
+  "data_file": "D:\\benchmark\\sensitivity_results\\scenario_b_n40_deepseek\\sensitivity_3x3_b.v4_20260407_180625_synthetic_match20\\summary_deepseek-v3-0324.json",
+  "total_samples": 27,
+  "overall_eas": 0.6058018423787903,
+  "parameter_eas": {
+    "rho": {
+      "elasticities_llm": [
+        0.0,
+        0.0,
+        0.08333333333333326
+      ],
+      "elasticities_bne": [
+        0.0,
+        0.0,
+        0.375
+      ],
+      "eas_score": 1.0,
+      "pearson_corr": 1.0,
+      "pearson_p": 0.0,
+      "spearman_corr": 1.0,
+      "spearman_p": 0.0,
+      "rmse": 0.1683938285136409,
+      "direction_consistency": 1.0,
+      "mean_elasticity_llm": 0.027777777777777752,
+      "mean_elasticity_bne": 0.125
+    },
+    "v_mean": {
+      "elasticities_llm": [
+        -0.5833333333333333,
+        -0.41666666666666674,
+        -0.49999999999999983
+      ],
+      "elasticities_bne": [
+        -0.7083333333333333,
+        -0.6249999999999999,
+        -0.3333333333333332
+      ],
+      "eas_score": 0.21160368475758065,
+      "pearson_corr": 0.21160368475758065,
+      "pearson_p": 0.8642627906696964,
+      "spearman_corr": 0.5,
+      "spearman_p": 0.6666666666666667,
+      "rmse": 0.17010345435994284,
+      "direction_consistency": 1.0,
+      "mean_elasticity_llm": -0.49999999999999994,
+      "mean_elasticity_bne": -0.5555555555555555
+    }
+  }
+}
